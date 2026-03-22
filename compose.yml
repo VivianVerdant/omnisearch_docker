@@ -1,0 +1,9 @@
+services:
+  omnisearch:
+    image: omnisearch:latest
+    container_name: omnisearch
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./config.ini:/usr/local/app/omnisearch/config.ini
