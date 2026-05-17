@@ -1,7 +1,7 @@
 services:
-  omnisearch:
-    image: omnisearch:latest
-    container_name: omnisearch
+  gaysearch:
+    image: vivianverdant/omnisearch_but_gay:latest
+    container_name: gaysearch
     restart: unless-stopped
     ports:
       - "5000:5000"

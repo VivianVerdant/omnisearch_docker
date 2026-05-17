@@ -1,2 +1,2 @@
-git clone https://git.bwaaa.monster/beaker
-git clone https://git.bwaaa.monster/omnisearch
+git pull https://git.bwaaa.monster/beaker
+git pull https://git.bwaaa.monster/omnisearch

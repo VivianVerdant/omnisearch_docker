@@ -1,2 +1,2 @@
 clear
-docker build --tag omnisearch_but_gay --file dockerfile .
+docker build --tag vivianverdant/omnisearch_but_gay:latest --file dockerfile .
